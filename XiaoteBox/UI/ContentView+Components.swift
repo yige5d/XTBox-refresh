@@ -95,6 +95,7 @@ struct Card<Content: View>: View {
 }
 
 // MARK: - Haptics
+// 触觉生成器按需创建，调用点都位于主线程的视图/反馈回调。
 
 /// 与视觉结果同一帧触发的触觉反馈；克制使用，只用于操作结果与破坏性确认。
 @MainActor
